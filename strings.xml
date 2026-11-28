@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BOUSAID OS</string>
+    <string name="brand_name">BOUSAID</string>
+    <string name="version_label">1.0 Alpha</string>
+    <string name="notification_listener_label">Centre de notifications BOUSAID OS</string>
+    <string name="vpn_service_label">Filtre local BOUSAID PROTECTION</string>
+    <string name="accessibility_service_label">Garde d’applications BOUSAID PROTECTION</string>
+    <string name="accessibility_service_description">Service optionnel utilisé uniquement pour appliquer vos blocages d’applications et limites de temps d’écran. BOUSAID OS ne lit jamais vos messages privés.</string>
+
+    <string name="nav_home">Accueil</string>
+    <string name="nav_drawer">Applications</string>
+    <string name="nav_islamic">Espace Islamique</string>
+    <string name="nav_protection">Protection</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_sunrise">Lever</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+
+    <string name="protection_disclaimer">Transparence : BOUSAID PROTECTION filtre localement les domaines via VPN/DNS et gère le temps d’écran via UsageStats. Aucun outil ne peut garantir un blocage à 100 % de tout contenu interdit.</string>
+    <string name="lock_dashboard_disclaimer">Tableau de bord compagnon : affiche les prières et rappels sans remplacer l’écran de verrouillage sécurisé d’Android.</string>
+</resources>

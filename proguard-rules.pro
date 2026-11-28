@@ -1,0 +1,2 @@
+-keep class com.bousaid.os.data.db.** { *; }
+-keepattributes *Annotation*
